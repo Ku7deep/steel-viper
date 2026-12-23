@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>STEEL VIPER — Run &amp; Gun Arcade</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="cabinet">
+    <div id="screen-wrap">
+      <canvas id="gameCanvas" width="480" height="270" aria-label="Steel Viper 2D Run and Gun Game"></canvas>
+      <div id="scanlines" class="enabled" aria-hidden="true"></div>
+      <div id="vignette" aria-hidden="true"></div>
+
+      <div id="hud-controls" aria-label="Game controls">
+        <button id="btn-mute" type="button" title="Toggle Sound (M)">SFX ON</button>
+        <button id="btn-crt" type="button" title="Toggle CRT Scanlines (C)">CRT ON</button>
+        <button id="btn-pause" type="button" title="Pause (P)">PAUSE</button>
+      </div>
+    </div>
+
+    <div id="control-bar" aria-label="Keyboard shortcuts">
+      <span><kbd>A</kbd><kbd>D</kbd> / <kbd>←</kbd><kbd>→</kbd> Run</span>
+      <span><kbd>W</kbd><kbd>S</kbd> / <kbd>↑</kbd><kbd>↓</kbd> Aim / Duck</span>
+      <span><kbd>Space</kbd> / <kbd>Z</kbd> Jump</span>
+      <span><kbd>J</kbd> / <kbd>X</kbd> / <kbd>Click</kbd> Fire</span>
+      <span><kbd>Shift</kbd> Aim Lock</span>
+      <span><kbd>S</kbd>+<kbd>Jump</kbd> Drop</span>
+    </div>
+
+    <div id="touch-controls" aria-hidden="true">
+      <div class="touch-dpad">
+        <button class="t-btn t-up" data-touch="up">▲</button>
+        <button class="t-btn t-left" data-touch="left">◀</button>
+        <button class="t-btn t-right" data-touch="right">▶</button>
+        <button class="t-btn t-down" data-touch="down">▼</button>
+      </div>
+      <div class="touch-actions">
+        <button class="t-btn t-lock" data-touch="lock">AIM</button>
+        <button class="t-btn t-jump" data-touch="jump">JUMP</button>
+        <button class="t-btn t-shoot" data-touch="shoot">FIRE</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/audio.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/sprites.js"></script>
+  <script src="src/level.js"></script>
+  <script src="src/entities.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>
